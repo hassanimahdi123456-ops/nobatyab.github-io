@@ -1,0 +1,6 @@
+{
+  "name": "نوبت‌یاب پذیرش۲۴ — ربات تلگرام",
+  "description": "ربات تلگرامی جستجو و پایش لحظه‌ای نوبت پزشکان در پذیرش۲۴ همراه با پنل مدیریت، شبیه‌ساز زنده و خروجی کد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

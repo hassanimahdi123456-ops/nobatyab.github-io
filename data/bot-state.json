@@ -1,0 +1,14 @@
+{
+  "users": [],
+  "webSessions": [],
+  "watches": [],
+  "alerts": [],
+  "patients": [],
+  "bookingOrders": [],
+  "subscribers": [
+    "6759293422"
+  ],
+  "telegramOffset": 542567008,
+  "totalChecks": 3,
+  "lastMonitorCycleAt": "2026-12-05T18:13:10.042Z"
+}
